@@ -57,12 +57,13 @@ function App() {
     async function loadAccount() {
       try {
         const response = await fetch("/api/auth/me");
-        if (response.status === 401) return;
         const body = await response.json().catch(() => ({}));
         if (!response.ok) throw new Error(body.error || "Unable to load your account.");
         if (active) setUser(body.user);
-        const result = await apiRequest("/api/favorites");
-        if (active) setFavorites(result.favorites);
+        if (body.user) {
+          const result = await apiRequest("/api/favorites");
+          if (active) setFavorites(result.favorites);
+        }
       } catch (error) {
         if (active) setAccountLoadError(error.message);
       } finally {
@@ -182,14 +183,19 @@ function CanvasScene() {
 
   useEffect(() => {
     const canvas = canvasRef.current;
+    if (!canvas) return undefined;
     const context = canvas.getContext("2d");
+    if (!context) return undefined;
     const ghost = { x: 50, y: 75, radius: 20, speed: 1.5, direction: 1, floatOffset: 0 };
     let frameId;
+    let active = true;
     let width = 0;
     const height = 150;
 
     function resize() {
-      const nextWidth = canvas.parentElement.clientWidth;
+      if (!active || !canvas.isConnected) return;
+      const nextWidth = canvas.parentElement?.clientWidth || 0;
+      if (!nextWidth) return;
       if (nextWidth === width) return;
       width = nextWidth;
       canvas.width = width;
@@ -264,7 +270,9 @@ function CanvasScene() {
     }
 
     function draw() {
+      if (!active || !canvas.isConnected) return;
       resize();
+      if (!width) return;
       context.clearRect(0, 0, width, height);
       context.fillStyle = "#000";
       context.beginPath();
@@ -304,6 +312,7 @@ function CanvasScene() {
     window.addEventListener("resize", resize);
     draw();
     return () => {
+      active = false;
       cancelAnimationFrame(frameId);
       window.removeEventListener("resize", resize);
     };
@@ -687,16 +696,34 @@ function RegisterPage() {
   async function submit(event) {
     event.preventDefault();
     const formData = new FormData(event.currentTarget);
+    const fullName = String(formData.get("fullName") || "").trim();
+    const email = String(formData.get("email") || "").trim();
+    const password = String(formData.get("password") || "");
+    const normalizedUsername = username.trim();
+
+    if (fullName.replace(/\s/g, "").length < 2) {
+      setError("Name must contain at least two letters or characters.");
+      return;
+    }
+    if (!/^[A-Za-z0-9_]{3,24}$/.test(normalizedUsername)) {
+      setError("Username must contain 3–24 letters, numbers, or underscores.");
+      return;
+    }
+    if (password.length < 10) {
+      setError("Password must contain at least 10 characters.");
+      return;
+    }
+
     setBusy(true);
     setError("");
     try {
       const result = await apiRequest("/api/auth/register", {
         method: "POST",
         body: JSON.stringify({
-          fullName: formData.get("fullName"),
-          email: formData.get("email"),
-          username,
-          password: formData.get("password")
+          fullName,
+          email,
+          username: normalizedUsername,
+          password
         })
       });
       account.setUser(result.user);

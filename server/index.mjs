@@ -83,8 +83,15 @@ app.post("/api/auth/register", {
   }
 }, async (request, reply) => {
   const { fullName, email, username, password } = request.body;
-  if (fullName.trim().length < 2) {
-    return reply.code(400).send({ error: "Name must contain at least two non-space characters." });
+  const normalizedFullName = fullName.trim();
+  const normalizedEmail = email.trim().toLowerCase();
+  const normalizedUsername = username.trim().toLowerCase();
+
+  if (normalizedFullName.replace(/\s/g, "").length < 2) {
+    return reply.code(400).send({ error: "Name must contain at least two letters or characters." });
+  }
+  if (!/^[A-Za-z0-9_]{3,24}$/.test(normalizedUsername)) {
+    return reply.code(400).send({ error: "Username must contain 3–24 letters, numbers, or underscores." });
   }
   const passwordHash = await bcrypt.hash(password, 12);
   let result;
@@ -93,7 +100,7 @@ app.post("/api/auth/register", {
       `INSERT INTO users (full_name, email, username, password_hash)
        VALUES ($1, $2, $3, $4)
        RETURNING id, full_name, email, username`,
-      [fullName.trim(), email.trim().toLowerCase(), username.trim().toLowerCase(), passwordHash]
+      [normalizedFullName, normalizedEmail, normalizedUsername, passwordHash]
     );
   } catch (error) {
     if (error.code === "23505") {
@@ -162,13 +169,19 @@ app.post("/api/auth/logout", async (_request, reply) => {
   return { message: "Signed out." };
 });
 
-app.get("/api/auth/me", { preHandler: app.authenticate }, async (request, reply) => {
+app.get("/api/auth/me", async (request) => {
+  try {
+    await request.jwtVerify();
+  } catch {
+    return { user: null };
+  }
+
   const result = await pool.query(
     "SELECT id, full_name, email, username FROM users WHERE id = $1",
     [request.user.sub]
   );
   const user = result.rows[0];
-  if (!user) return reply.code(401).send({ error: "Please sign in to continue." });
+  if (!user) return { user: null };
   return {
     user: { id: user.id, fullName: user.full_name, email: user.email, username: user.username }
   };
