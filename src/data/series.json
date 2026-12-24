@@ -1,0 +1,102 @@
+{
+  "stories": [
+    {
+      "id": "pandit-vedant",
+      "title": "Pandit Vedant",
+      "image": "pandit vedant.jpeg",
+      "tags": "Fairy Tale Horror │ Paranormal Horror │ Survival Horror │ Folklore │ Thrilling │ Intense",
+      "cast": "Abhinav (Assistant Producer) , Eight Studios (Production House) , Priyankaa (Junior Producer) , Vanshika Srivastava (Production Intern) , Vivek Rawat (Narrator and Production Partner) , Maimoona Shafique (Associate Producer)",
+      "description": "Pandit Vedant, Benaras ke pavitra sheher ke ek purohit hain jinke paas ek mysterious past hai. Unke zindaagi mein ek haatse ke kaaran unhein ek doosre zindagi mein kadam badhane par majboor kia jata hai. Vedant din mein mannat poori karte hain aur raat mein bhooton ka saamna karte hain."
+    },
+    {
+      "id": "dracula",
+      "title": "Dracula",
+      "image": "dracula.webp",
+      "tags": "Dark │ Adventure │ Action │ Thrilling │ Classic Mystery │ Suspenceful",
+      "cast": "Rushabh (Show Runner) , Nikunj (Show Runner) , Akki (Dracula's Voice) , Archit (Writer) , Eight Studios (Producer) , Gautam (Production Partner) , Ashu (Narrator) , Anup (Content Head) , Mohit (Music , Sound Design , Dolby Atmos Mix)",
+      "description": "Immortal, dangerous, and bloodthirsty, Dracula is in India and he is seeking revenge. But he is not aware that a world of evil powers is out to destroy him. Saal hai 1857 and Britishers ke against ek Hindustan ki Azadi ki movement shuru ho chuki hai. Isi sab ke beech ek young khubsoorat explorer Anita, Dracula ke haath lag jaati hai."
+    },
+    {
+      "id": "veerangarh",
+      "title": "Veerangarh",
+      "image": "veerangarh.jpeg",
+      "tags": "Horror │ Thrilling │ Intense │ Love │ Suspenceful │ Action",
+      "cast": "Nimit Vora (Original Author , Show Writer) , Saurav Chatterjee (Show Team) , Kamala Kuniyal (Show Team)",
+      "description": "Veeraan-Gadh, a cursed village that is haunted by death once again when the doors of the haunted mansion, which had been closed for years, are opened. Prabhat and Neelam Bharadwaj, who come there to start a factory on the land adjacent to Veeran-Gadh, mysteriously disappear in a haunted mansion there.Their only son Siddharth reaches Veeraan-Gadh in search of them, but after coming there Siddharth also puts his life in trouble.Veeraan-Gadh is such a terrible village where whoever came, could not return from that village again. There are countless unsolved mysteries in that mansion."
+    },
+    {
+      "id": "danny",
+      "title": "Danny",
+      "image": "danny.jpeg",
+      "tags": "Horror │ Suspenceful │ Thrilling │ Vampires and Warewolves",
+      "cast": "Headfone (Production Company)",
+      "description": "Danny D'Costa owns the large ancient Ratnagarh Palace in the middle of \"Kali Ghati\", which all the locals are scared of. Ranvijay, a lawyer, is asked by his law firm to meet Danny D'Costa at his palace to help him with a property deal. The visit raises many questions in Ravvijay's mind."
+    },
+    {
+      "id": "rudra",
+      "title": "Rudra",
+      "image": "rudra.jpeg",
+      "tags": "Horror │ Suspenceful │ Thrilling │ Vampires and Warewolves",
+      "cast": "Headfone (Production Company)",
+      "description": "Rudra is adjusting to his new life in Ratnagarh, Rajasthan as a vampire. He doesn't realise that an evil power lurks in the most unexpected form. Will he find out before it's too late?"
+    },
+    {
+      "id": "dcosta",
+      "title": "Dcosta",
+      "image": "dcosta.jpeg",
+      "tags": "Horror │ Suspenceful │ Thrilling │ Vampires and Warewolves",
+      "cast": "Headfone (Production Company)",
+      "description": "The harrowing account of two brothers - Daniel and Cyrus D'Costa, and how they transformed into the feared monsters they're known as today."
+    }
+  ],
+  "podcasts": [
+    {
+      "id": "indian-paranormal-podcast",
+      "title": "Indian Paranormal Podcast",
+      "image": "ipp.jpeg",
+      "tags": "Fairy Tale Horror │ Paranormal Horror │ Survival Horror │ Folklore │ Thrilling │ Intense",
+      "cast": "Abhinav (Assistant Producer) , Eight Studios (Production House) , Priyankaa (Junior Producer) , Vanshika Srivastava (Production Intern) , Vivek Rawat (Narrator and Production Partner) , Maimoona Shafique (Associate Producer)",
+      "description": "Indian Paranormal Podcast, Benaras ke pavitra sheher ke ek purohit hain jinke paas ek mysterious past hai. Unke zindaagi mein ek haatse ke kaaran unhein ek doosre zindagi mein kadam badhane par majboor kia jata hai. Vedant din mein mannat poori karte hain aur raat mein bhooton ka saamna karte hain."
+    },
+    {
+      "id": "horror-time-podcast",
+      "title": "Horror Time Podcast",
+      "image": "horrortime.jpeg",
+      "tags": "Dark │ Adventure │ Action │ Thrilling │ Classic Mystery │ Suspenceful",
+      "cast": "Rushabh (Show Runner) , Nikunj (Show Runner) , Akki (horror time podcast's Voice) , Archit (Writer) , Eight Studios (Producer) , Gautam (Production Partner) , Ashu (Narrator) , Anup (Content Head) , Mohit (Music , Sound Design , Dolby Atmos Mix)",
+      "description": "Immortal, dangerous, and bloodthirsty, horror time podcast is in India and he is seeking revenge. But he is not aware that a world of evil powers is out to destroy him. Saal hai 1857 and Britishers ke against ek Hindustan ki Azadi ki movement shuru ho chuki hai. Isi sab ke beech ek young khubsoorat explorer Anita, horror time podcast ke haath lag jaati hai."
+    },
+    {
+      "id": "veerangarh",
+      "title": "Veerangarh",
+      "image": "veerangarh.jpeg",
+      "tags": "Horror │ Thrilling │ Intense │ Love │ Suspenceful │ Action",
+      "cast": "Nimit Vora (Original Author , Show Writer) , Saurav Chatterjee (Show Team) , Kamala Kuniyal (Show Team)",
+      "description": "Veeraan-Gadh, a cursed village that is haunted by death once again when the doors of the haunted mansion, which had been closed for years, are opened. Prabhat and Neelam Bharadwaj, who come there to start a factory on the land adjacent to Veeran-Gadh, mysteriously disappear in a haunted mansion there.Their only son Siddharth reaches Veeraan-Gadh in search of them, but after coming there Siddharth also puts his life in trouble.Veeraan-Gadh is such a terrible village where whoever came, could not return from that village again. There are countless unsolved mysteries in that mansion."
+    },
+    {
+      "id": "danny",
+      "title": "Danny",
+      "image": "danny.jpeg",
+      "tags": "Horror │ Suspenceful │ Thrilling │ Vampires and Warewolves",
+      "cast": "Headfone (Production Company)",
+      "description": "Danny D'Costa owns the large ancient Ratnagarh Palace in the middle of \"Kali Ghati\", which all the locals are scared of. Ranvijay, a lawyer, is asked by his law firm to meet Danny D'Costa at his palace to help him with a property deal. The visit raises many questions in Ravvijay's mind."
+    },
+    {
+      "id": "rudra",
+      "title": "Rudra",
+      "image": "rudra.jpeg",
+      "tags": "Horror │ Suspenceful │ Thrilling │ Vampires and Warewolves",
+      "cast": "Headfone (Production Company)",
+      "description": "Rudra is adjusting to his new life in Ratnagarh, Rajasthan as a vampire. He doesn't realise that an evil power lurks in the most unexpected form. Will he find out before it's too late?"
+    },
+    {
+      "id": "dcosta",
+      "title": "Dcosta",
+      "image": "dcosta.jpeg",
+      "tags": "Horror │ Suspenceful │ Thrilling │ Vampires and Warewolves",
+      "cast": "Headfone (Production Company)",
+      "description": "The harrowing account of two brothers - Daniel and Cyrus D'Costa, and how they transformed into the feared monsters they're known as today."
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+[
+  {
+    "id": "the-conjuring-universe",
+    "title": "The Conjuring Universe",
+    "image": "conjuring universe.jpg",
+    "owner": "Warner Bros. / New Line Cinema",
+    "country": "USA",
+    "description": "The Conjuring Universe is a series of interconnected supernatural horror films inspired by the real-life\nparanormal investigations of Ed and Lorraine Warren. With demonic dolls, haunted nuns, and cursed families,\nthe universe blends atmospheric storytelling with terrifying lore. Each film ties back to cursed objects in\nthe Warrens’ artifact room, creating a deeply immersive horror mythology.",
+    "films": [
+      {
+        "title": "The Conjuring (2013)",
+        "image": "conjuring cover.jpg",
+        "director": "James Wan",
+        "cast": "Vera Farmiga, Patrick Wilson",
+        "description": "Based on the Perron family haunting, Ed and Lorraine Warren investigate a dark presence in a\nfarmhouse. The family is terrorized by ghostly events escalating toward possession. The Warrens\nuncover the story of a witch who cursed the land. Their exorcism is a race against time. It's the\nfilm that launched the entire universe."
+      },
+      {
+        "title": "Annabelle (2014)",
+        "image": "annabelle cover.jpg",
+        "director": "John R. Leonetti",
+        "cast": "Annabelle Wallis, Ward Horton",
+        "description": "After a cult attack, a possessed doll named Annabelle becomes a conduit for evil. A young couple is\ntormented by supernatural occurrences linked to the doll. The story expands on one of the Warrens’\nmost iconic cursed objects. It sets the stage for deeper horrors. The origin of evil begins here."
+      },
+      {
+        "title": "The Conjuring 2 (2016)",
+        "image": "conjuring 2 cover.webp",
+        "director": "James Wan",
+        "cast": "Vera Farmiga, Patrick Wilson",
+        "description": "The Warrens travel to England to help a family plagued by a poltergeist. They uncover deeper forces\nat work — including the terrifying demon Valak. As faith is tested, Lorraine faces prophetic\nvisions. This sequel is both chilling and emotional. It's one of the most acclaimed in the series."
+      },
+      {
+        "title": "Annabelle: Creation (2017)",
+        "image": "annabelle creation cover.jpg",
+        "director": "David F. Sandberg",
+        "cast": "Stephanie Sigman, Talitha Bateman",
+        "description": "This prequel reveals the true origin of the Annabelle doll. A grieving couple invites orphans into\ntheir home, only for dark forces to emerge. The demon manipulates children and feeds on fear.\nTerrifying and tragic, it adds depth to the Annabelle legend. One of the scariest entries in the\nfranchise."
+      },
+      {
+        "title": "The Nun (2018)",
+        "image": "nun cover.jpg",
+        "director": "Corin Hardy",
+        "cast": "Taissa Farmiga, Demián Bichir",
+        "description": "Set in 1952 Romania, a priest and a novice investigate a haunted abbey. They confront Valak — the\ndemon nun. Gothic visuals and atmosphere make it unique. It reveals the origin of evil within the\nchurch. The darkest chapter in the universe begins here."
+      },
+      {
+        "title": "The Curse Of La Llorona (2019)",
+        "image": "curse of la llorona.jpg",
+        "director": "Michael Chaves",
+        "cast": "Linda Cardellini, Raymond Cruz, Patricia Velásquez",
+        "description": "A social worker ignores warnings and accidentally releases the ghost of La Llorona. The spirit\ntargets her children, trying to drown them. She turns to a former priest-turned-shaman for help.\nBased on the Latin American legend of the Weeping Woman. A supernatural battle for her family’s\nsurvival begins."
+      },
+      {
+        "title": "Annabelle Comes Home (2019)",
+        "image": "annabelle comes home cover.jpg",
+        "director": "Gary Dauberman",
+        "cast": "Mckenna Grace, Madison Iseman, Katie Sarife, Vera Farmiga,\nPatrick Wilson",
+        "description": "The Warrens lock the Annabelle doll inside their artifact room to stop her chaos. But one night, a\ncurious friend of their babysitter unleashes her spirit. The doll awakens other cursed artifacts and\nspirits. Judy Warren must face the horrors her parents have fought. A haunted house night filled\nwith demonic energy."
+      },
+      {
+        "title": "The Nun 2 (2023)",
+        "image": "nun 2 cover.jpg",
+        "director": "Michael Chaves",
+        "cast": "Taissa Farmiga, Jonas Bloquet, Storm Reid, Bonnie Aarons",
+        "description": "Sister Irene is called once again to fight Valak, the demonic nun. A string of murders across Europe\nleads her back into the darkness. The demon targets vulnerable souls to strengthen its power. Irene\nuncovers a tragic religious past linked to her visions. A chilling continuation with deeper lore and\nnew terror."
+      },
+      {
+        "title": "The Conjuring : Last Rites (2025)",
+        "image": "conjuring last rites cover.jpg",
+        "director": "Michael Chaves",
+        "cast": "Patrick Wilson, Vera Farmiga",
+        "description": "The final installment in the Conjuring saga will explore the Warrens' most dangerous and final case.\nSupernatural stakes are higher than ever. A demonic force linked to sacred rites emerges. The\nWarrens must face death, possession, and betrayal. Touted as a grand finale to the entire universe."
+      }
+    ]
+  },
+  {
+    "id": "insidious-universe",
+    "title": "Insidious Universe",
+    "image": "insidious universe.png",
+    "owner": "Blumhouse Productions",
+    "country": "USA",
+    "description": "The Insidious Universe explores the terrifying consequences of astral projection and the existence of a\ndark, ghostly realm known as \"The Further.\" Featuring the Lambert family and psychic Elise Rainier, each\nfilm delves into different facets of spiritual danger. The franchise blends paranormal horror with emotional\ntrauma and family legacies.",
+    "films": [
+      {
+        "title": "Insidious (2010)",
+        "image": "insidious cover.jpg",
+        "director": "James Wan",
+        "cast": "Patrick Wilson, Rose Byrne, Lin Shaye",
+        "description": "A couple's son mysteriously falls into a coma and becomes a vessel for evil entities. The family\nseeks help from psychic Elise, who uncovers a portal to \"The Further.\" Josh must venture into the\nrealm to save his son. The film’s unique concept and chilling visuals redefined modern horror. A\ngenre-defining start to the universe."
+      },
+      {
+        "title": "Insidious: Chapter 2 (2013)",
+        "image": "insidious 2 cover.jpg",
+        "director": "James Wan",
+        "cast": "Patrick Wilson, Rose Byrne, Lin Shaye",
+        "description": "The haunting continues as Josh returns from The Further — but he may not be alone. Elise’s team\ninvestigates a ghost from Josh's past. Twisted timelines and secrets unravel. The family’s trauma\nruns deeper than expected. A haunting follow-up that expands on the first film's lore."
+      },
+      {
+        "title": "Insidious: Chapter 3 (2015)",
+        "image": "insidious 3 cover.jpg",
+        "director": "Leigh Whannell",
+        "cast": "Stefanie Scott, Dermot Mulroney, Lin Shaye",
+        "description": "A prequel to the original films, Elise is drawn back into the world of spirits to help a grieving\nteenager. A malevolent entity called \"The Man Who Can’t Breathe\" begins tormenting her. Elise\nconfronts her fears and opens the door to becoming a psychic medium. It's a deeper look into her\norigin story."
+      },
+      {
+        "title": "Insidious: The Last Key (2018)",
+        "image": "insidious the last key cover.jpg",
+        "director": "Adam Robitel",
+        "cast": "Lin Shaye, Angus Sampson, Leigh Whannell",
+        "description": "Elise returns to her childhood home where her first haunting occurred. There, she confronts the\norigin of her powers and painful family memories. A sinister entity known as KeyFace feeds on fear\nand silence. The past and present collide in terrifying ways. Elise’s legacy is tested like never\nbefore."
+      },
+      {
+        "title": "Insidious: The Red Door (2023)",
+        "image": "insidious the red door cover.jpg",
+        "director": "Patrick Wilson",
+        "cast": "Patrick Wilson, Ty Simpkins, Rose Byrne",
+        "description": "Set years later, the Lambert family must again confront the demons of The Further. Dalton's memories\nresurface as he enters college — unlocking the Red Door. Father and son must journey into darkness\nto finally seal it. A full-circle end to the original story arc. Emotion and horror blend powerfully\nhere."
+      }
+    ]
+  },
+  {
+    "id": "the-evil-dead-universe",
+    "title": "The Evil Dead Universe",
+    "image": "evildead universe.png",
+    "owner": "Renaissance Pictures / Ghost House Pictures",
+    "country": "USA",
+    "description": "The Evil Dead Universe is a cult-classic horror saga known for its gory, over-the-top violence, demonic\npossession, and the infamous *Necronomicon Ex-Mortis* — the Book of the Dead. Anchored by Ash Williams, the\nfranchise blends slapstick comedy with supernatural horror. With multiple reboots, a TV series, and modern\nreinterpretations, the legacy of this universe continues to thrive.",
+    "films": [
+      {
+        "title": "The Evil Dead (1981)",
+        "image": "the evil dead cover.jpg",
+        "director": "Sam Raimi",
+        "cast": "Bruce Campbell, Ellen Sandweiss",
+        "description": "Five friends travel to a remote cabin and discover the Book of the Dead. Upon reading from it,\ndemonic forces are unleashed. One by one, they're possessed by evil spirits. Ash Williams must\nsurvive a night of unspeakable terror. The film’s low-budget style became iconic in horror history."
+      },
+      {
+        "title": "Evil Dead 2 (1987)",
+        "image": "evil dead 2 cover.jpg",
+        "director": "Sam Raimi",
+        "cast": "Bruce Campbell, Sarah Berry",
+        "description": "A comedic reboot and sequel rolled into one. Ash once again battles demonic forces in the cabin.\nThis time, his own hand turns against him. Packed with gore, slapstick horror, and surreal imagery,\nthe film embraces camp and chaos. It solidifies Ash as a legendary horror hero."
+      },
+      {
+        "title": "Army of Darkness (1992)",
+        "image": "army of darkness cover.jpg",
+        "director": "Sam Raimi",
+        "cast": "Bruce Campbell, Embeth Davidtz",
+        "description": "Transported to the medieval era, Ash must retrieve the Necronomicon to return home. He battles an\narmy of undead and becomes an unlikely savior. Mixing fantasy, action, and horror, this cult\nfavorite is packed with catchphrases and chainsaw mayhem. “Hail to the king, baby.”"
+      },
+      {
+        "title": "Cabin In The Woods (2012)",
+        "image": "cabin in the woods cover.jpg",
+        "director": "Drew Goddard",
+        "cast": "Kristen Connolly, Chris Hemsworth, Fran Kranz, Richard Jenkins",
+        "description": "Five college students vacation at a remote cabin but are unknowingly part of a ritual sacrifice.\nTheir choices are controlled by a secret organization. As monsters are unleashed, the truth of the\nritual emerges. The film deconstructs horror tropes with wit and bloodshed. A meta-horror\nmasterpiece with a shocking finale."
+      },
+      {
+        "title": "Evil Dead (2013)",
+        "image": "evil dead cover.jpg",
+        "director": "Fede Álvarez",
+        "cast": "Jane Levy, Shiloh Fernandez",
+        "description": "A modern, blood-soaked reboot of the original. A group of friends, helping one battle addiction, end\nup invoking demonic horrors. The violence is intense, brutal, and unforgiving. It retains the\noriginal’s core while cranking up the terror. A fresh and terrifying revival of the franchise."
+      },
+      {
+        "title": "Ash vs Evil Dead (2015)",
+        "image": "ash vs evil dead cover.jpg",
+        "director": "Sam Raimi, Rick Jacobson, Mark Beesley",
+        "cast": "Bruce Campbell, Ray Santiago, Dana DeLorenzo, Lucy Lawles",
+        "description": "Ash, now older and working in a department store, is dragged back into horror after reading from the\nNecronomicon. He forms a reluctant team to stop demonic forces. The series mixes gore, action, and\nabsurd comedy. Ash battles personal trauma while fighting ancient evil. It expands the Evil Dead\nlegacy with humor and horror."
+      },
+      {
+        "title": "Evil Dead Rise (2023)",
+        "image": "evil dead rise cover.jpg",
+        "director": "Lee Cronin",
+        "cast": "Alyssa Sutherland, Lily Sullivan",
+        "description": "Taking the horror from the woods to the city, a cursed book resurfaces in a high-rise apartment. Two\nsisters must fight for survival as demonic forces turn a family into monsters. Gritty and\nclaustrophobic, it breathes new life into the Evil Dead mythos. The terror is now urban and\npersonal."
+      }
+    ]
+  },
+  {
+    "id": "stree-universe",
+    "title": "Stree Universe",
+    "image": "stree universe.png",
+    "owner": "Maddock Films",
+    "country": "India",
+    "description": "The Stree Universe is India's first horror-comedy cinematic universe, blending supernatural folklore with\nhumor and social commentary. Each film introduces mythical beings inspired by Indian legends and connects\nthrough shared characters and settings, building toward a larger narrative. With quirky heroes, ghostly\nbrides, and forest spirits, it's a unique take on horror storytelling.",
+    "films": [
+      {
+        "title": "Stree (2018)",
+        "image": "stree cover.jpg",
+        "director": "Amar Kaushik",
+        "cast": "Rajkummar Rao, Shraddha Kapoor, Pankaj Tripathi",
+        "description": "In a small town plagued by the spirit of a woman who abducts men during festivals, a tailor finds\nhimself drawn into the mystery. With the help of friends and a mysterious girl, he uncovers the\nghost's tragic past. Stree blends horror and humor effortlessly. Based on the urban legend of “Nale\nBa.” A modern cult classic."
+      },
+      {
+        "title": "Roohi (2021)",
+        "image": "roohi cover.jpg",
+        "director": "Hardik Mehta",
+        "cast": "Rajkummar Rao, Janhvi Kapoor, Varun Sharma",
+        "description": "Two small-town goons kidnap a girl, only to discover she’s possessed by a spirit named Afza. As one\nfalls for the girl and the other for the ghost, chaos ensues. The film explores female rage, inner\ndemons, and identity. A horror-comedy with a feminist twist. Links directly to Stree through\nworld-building."
+      },
+      {
+        "title": "Bhediya (2022)",
+        "image": "bhediya cover.jpg",
+        "director": "Amar Kaushik",
+        "cast": "Varun Dhawan, Kriti Sanon, Deepak Dobriyal",
+        "description": "Set in Arunachal Pradesh, a man gets bitten by a mythical wolf and begins transforming into one. As\nhe struggles with his new identity, a larger conflict between nature and modernity unfolds. Rich in\nfolklore, humor, and stunning VFX. Sets up the supernatural connection to Stree and Roohi. A\nwerewolf tale with heart."
+      },
+      {
+        "title": "Stree 2 (2024)",
+        "image": "stree 2 cover.jpg",
+        "director": "Amar Kaushik",
+        "cast": "Rajkummar Rao, Shraddha Kapoor, Pankaj Tripathi",
+        "description": "The sequel to the original Stree, the film promises to dive deeper into the ghost’s origins.\nReturning characters are expected to unite against a greater supernatural threat. Hints from Roohi\nand Bhediya suggest crossovers. A major expansion of the Indian horror-comedy universe. Highly\nanticipated by fans of the genre."
+      },
+      {
+        "title": "Munjya (2024)",
+        "image": "munjya cover.jpg",
+        "director": "Aditya Sarpotdar",
+        "cast": "Abhay Verma, Sharvari Wagh, Mona Singh",
+        "description": "Based on Konkan folklore, a young man is haunted by the spirit of a boy named Munjya. The ghost\nseeks an unfulfilled marriage wish and binds itself to the man. As supernatural chaos escalates,\nfamily secrets emerge. Set in the same universe as Stree and Bhediya. Horror and comedy blend in\nthis Indian myth-based tale."
+      }
+    ]
+  },
+  {
+    "id": "1920-universe",
+    "title": "1920 Universe",
+    "image": "1920 universe.jpg",
+    "owner": "Vikram Bhatt / Loneranger Productions",
+    "country": "India",
+    "description": "The 1920 Universe is a series of Indian horror films known for their gothic aesthetics, haunted mansions,\nreligious overtones, and possession-driven plots. Spanning decades of horror, these films often explore\nbetrayal, reincarnation, and the fight between good and evil. It laid the groundwork for Bollywood’s modern\nsupernatural genre.",
+    "films": [
+      {
+        "title": "1920 (2008)",
+        "image": "1920 cover.jpg",
+        "director": "Vikram Bhatt",
+        "cast": "Rajneesh Duggal, Adah Sharma",
+        "description": "A newlywed couple moves into a haunted mansion where the wife becomes possessed by a vengeful\nspirit. The husband, an atheist, must rediscover faith to save her. A blend of gothic horror and\nexorcism. Noted for its eerie atmosphere and chilling visuals. A landmark horror hit in Bollywood."
+      },
+      {
+        "title": "1920: Evil Returns (2012)",
+        "image": "1920 evil returns cover.jpg",
+        "director": "Bhushan Patel",
+        "cast": "Aftab Shivdasani, Tia Bajpai",
+        "description": "A poet finds an unconscious woman and takes her home, only to discover she’s haunted by a demonic\nentity. As she loses herself to possession, dark secrets emerge. The film continues the theme of\nsacrificial love. Packed with jump scares and haunting music. A spiritual successor to the original."
+      },
+      {
+        "title": "1920 London (2016)",
+        "image": "1920 london cover.webp",
+        "director": "Tinu Suresh Desai",
+        "cast": "Sharman Joshi, Meera Chopra",
+        "description": "Shivangi's husband becomes possessed in London after receiving a cursed gift. She seeks help from\nher ex-lover, an exorcist with a troubled past. The confrontation leads to revelations of betrayal\nand dark magic. This installment adds international flair. Themes of karma and past sins dominate\nthe story."
+      },
+      {
+        "title": "1921 (2018)",
+        "image": "1921 cover.jpg",
+        "director": "Vikram Bhatt",
+        "cast": "Zareen Khan, Karan Kundrra",
+        "description": "A musician in England begins to experience paranormal disturbances and turns to a psychic for help.\nAs they investigate the mansion’s dark past, deeper spiritual truths emerge. A prequel exploring\nthemes of guilt, soul-cleansing, and salvation. Atmospheric with a classical horror feel."
+      },
+      {
+        "title": "1920: Horrors of the Heart (2023)",
+        "image": "1920 horrors of heart cover.jpg",
+        "director": "Krishna Bhatt",
+        "cast": "Avika Gor, Rahul Dev",
+        "description": "The latest entry in the saga follows a daughter who seeks revenge on her estranged mother. But the\nemotional hatred turns into something more sinister. The story explores generational trauma, black\nmagic, and inner darkness. A more psychological twist in the series. Adds a new layer to the 1920\nmythology."
+      }
+    ]
+  }
+]

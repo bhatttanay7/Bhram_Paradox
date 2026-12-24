@@ -1,0 +1,162 @@
+[
+  {
+    "id": "the-conjuring",
+    "title": "The Conjuring",
+    "image": "conjuring cover.jpg",
+    "director": "James Wan",
+    "cast": "Patrick Wilson, Vera Farmiga",
+    "description": "A haunted farmhouse becomes the site of terrifying demonic activity. Paranormal investigators Ed and Lorraine\nWarren uncover sinister forces. The spirits torment the Perron family relentlessly. Based on a true case\nfrom the Warrens' files. One of the most chilling supernatural tales in cinema."
+  },
+  {
+    "id": "insidious",
+    "title": "Insidious",
+    "image": "insidious cover.jpg",
+    "director": "James Wan",
+    "cast": "Patrick Wilson, Rose Byrne",
+    "description": "When their son falls into a mysterious coma, the Lambert family faces terrifying hauntings. They discover\nhe’s trapped in a spectral realm called The Further. Demons try to use his body as a vessel. A psychic and\nghost hunters try to rescue him. A deeply atmospheric and original horror film."
+  },
+  {
+    "id": "hereditary",
+    "title": "Hereditary",
+    "image": "hereditary cover.jpg",
+    "director": "Ari Aster",
+    "cast": "Toni Collette, Alex Wolff",
+    "description": "A grieving family uncovers terrifying secrets about their ancestry. Strange events spiral into cult rituals\nand possession. Grief turns into madness and horror. Every member is drawn into a terrifying legacy. A\ndisturbing masterpiece of psychological terror."
+  },
+  {
+    "id": "the-exorcist",
+    "title": "The Exorcist",
+    "image": "exorcist cover.jpg",
+    "director": "William Friedkin",
+    "cast": "Linda Blair, Ellen Burstyn",
+    "description": "When a young girl is possessed by a demon, two priests are called for an exorcism. The power of evil tests\ntheir limits. Her body contorts, her voice changes, and chaos erupts. A chilling battle of faith and\ndarkness. One of the most legendary horror films ever made."
+  },
+  {
+    "id": "get-out",
+    "title": "Get Out",
+    "image": "get out cover.jpg",
+    "director": "Jordan Peele",
+    "cast": "Daniel Kaluuya, Allison Williams",
+    "description": "A Black man visits his white girlfriend’s family estate. What begins as awkward soon turns deeply sinister.\nHe uncovers a disturbing secret behind their kindness. Hypnosis and mind control twist reality. A smart,\nsocially charged psychological horror."
+  },
+  {
+    "id": "the-babadook",
+    "title": "The Babadook",
+    "image": "babadook cover.jpg",
+    "director": "Jennifer Kent",
+    "cast": "Essie Davis, Noah Wiseman",
+    "description": "A widow and her son are haunted by a mysterious book. The creature inside begins to invade their lives. Fear\nand grief take on monstrous form. The Babadook cannot be ignored. A deeply emotional and terrifying\nexperience."
+  },
+  {
+    "id": "it",
+    "title": "It (2017)",
+    "image": "it cover.jpg",
+    "director": "Andy Muschietti",
+    "cast": "Bill Skarsgård, Jaeden Martell",
+    "description": "In the town of Derry, children vanish mysteriously. A group of kids face their worst fears. An evil clown\nnamed Pennywise feeds on terror. The Losers Club must stand together. A blend of nostalgia, trauma, and\nsupernatural dread."
+  },
+  {
+    "id": "the-ring",
+    "title": "The Ring",
+    "image": "the ring cover.jpg",
+    "director": "Gore Verbinski",
+    "cast": "Naomi Watts, Daveigh Chase",
+    "description": "A cursed videotape brings death seven days after viewing. A journalist investigates the origin of the tape. A\nspirit trapped by trauma unleashes fury. Time is running out to break the curse. Haunting visuals and dread\nbuild terror slowly."
+  },
+  {
+    "id": "the-shining",
+    "title": "The Shining",
+    "image": "the shining cover.jpg",
+    "director": "Stanley Kubrick",
+    "cast": "Jack Nicholson, Shelley Duvall",
+    "description": "A writer takes a winter caretaker job at a haunted hotel. The isolation drives him into madness. Ghosts and a\ndark past grip the halls. His descent endangers his family. Iconic, unsettling, and forever disturbing."
+  },
+  {
+    "id": "a-nightmare-on-elm-street",
+    "title": "A Nightmare on Elm Street",
+    "image": "a nightmare on elm street cover.jpg",
+    "director": "Wes Craven",
+    "cast": "Heather Langenkamp, Robert Englund",
+    "description": "Teenagers are hunted in their dreams by a burned killer. Freddy Krueger’s glove claws through the\nsubconscious. If you die in the dream, you die in real life. No one is safe when asleep. A cult classic that\nredefined nightmares."
+  },
+  {
+    "id": "halloween",
+    "title": "Halloween (1978)",
+    "image": "halloween cover.jpg",
+    "director": "John Carpenter",
+    "cast": "Jamie Lee Curtis, Donald Pleasence",
+    "description": "Michael Myers escapes from a mental institution on Halloween night. He returns to his hometown to unleash\nterror. Babysitters and teens become his targets. Laurie Strode must survive his relentless pursuit. The\nslasher that launched a genre."
+  },
+  {
+    "id": "paranormal-activity",
+    "title": "Paranormal Activity",
+    "image": "paranormal activity cover.jpg",
+    "director": "Oren Peli",
+    "cast": "Katie Featherston, Micah Sloat",
+    "description": "A couple sets up cameras to capture ghostly happenings in their home. The footage reveals increasing\nsupernatural torment. Tensions and terror escalate with each night. A low-budget film with massive impact.\nRedefined found-footage horror."
+  },
+  {
+    "id": "the-texas-chainsaw-massacre",
+    "title": "The Texas Chainsaw Massacre",
+    "image": "the texas chainsaw massacre cover.jpg",
+    "director": "Tobe Hooper",
+    "cast": "Marilyn Burns, Gunnar Hansen",
+    "description": "A group of friends stumble upon a house of horrors in rural Texas. Leatherface, wielding a chainsaw,\nterrorizes them one by one. Screams echo as survival fades. Inspired by real-life killer Ed Gein. Brutal,\nraw, and unforgettable."
+  },
+  {
+    "id": "the-witch",
+    "title": "The Witch",
+    "image": "the witch cover.jpg",
+    "director": "Robert Eggers",
+    "cast": "Anya Taylor-Joy, Ralph Ineson",
+    "description": "In 1600s New England, a puritan family is exiled to the woods. Dark forces isolate and test their faith. A\nchild disappears and paranoia grows. Evil manifests in subtle, haunting ways. A chilling folk tale of\nwitchcraft and fear."
+  },
+  {
+    "id": "midsommar",
+    "title": "Midsommar",
+    "image": "midsommar cover.jpg",
+    "director": "Ari Aster",
+    "cast": "Florence Pugh, Jack Reynor",
+    "description": "A grieving woman joins her boyfriend’s friends on a trip to Sweden. A midsummer festival hides strange\nrituals and dark secrets. Beauty masks horror as the cult's intentions unfold. Dread grows in broad\ndaylight. A slow-burning nightmare wrapped in flowers."
+  },
+  {
+    "id": "us",
+    "title": "Us",
+    "image": "us cover.jpg",
+    "director": "Jordan Peele",
+    "cast": "Lupita Nyong'o, Winston Duke",
+    "description": "A family's vacation turns horrifying when their evil doppelgängers appear. The attackers wear red and carry\ngolden scissors. They seem tied to a dark underground conspiracy. Fear blends with social commentary.\nOriginal, eerie, and unforgettable."
+  },
+  {
+    "id": "sinister",
+    "title": "Sinister",
+    "image": "sinister cover.jpg",
+    "director": "Scott Derrickson",
+    "cast": "Ethan Hawke, Juliet Rylance",
+    "description": "A true crime writer finds disturbing footage in his attic. Each reel reveals horrific murders tied to a demon\nnamed Bughuul. His curiosity unleashes dark forces. Paranormal evil infiltrates his family. Sinister visuals\nand atmosphere grip hard."
+  },
+  {
+    "id": "it-follows",
+    "title": "It Follows",
+    "image": "it follows cover.jpg",
+    "director": "David Robert Mitchell",
+    "cast": "Maika Monroe, Keir Gilchrist",
+    "description": "A supernatural entity stalks its victims after intimate encounters. It moves slowly, taking any human form.\nEscape seems impossible once it’s passed on. Only cleverness and sacrifice can slow it down. An original and\nunsettling indie horror gem."
+  },
+  {
+    "id": "annabelle",
+    "title": "Annabelle",
+    "image": "annabelle cover.jpg",
+    "director": "John R. Leonetti",
+    "cast": "Annabelle Wallis, Ward Horton",
+    "description": "A haunted doll torments a young couple expecting their first child. Strange occurrences and violent attacks\nunfold. A cult ritual binds a demonic force to the doll. It spreads fear wherever it goes. A terrifying\nchapter in The Conjuring Universe."
+  },
+  {
+    "id": "the-blair-witch-project",
+    "title": "The Blair Witch Project",
+    "image": "the blair witch project cover.jpg",
+    "director": "Daniel Myrick, Eduardo Sánchez",
+    "cast": "Heather Donahue, Michael C. Williams",
+    "description": "Three students vanish while filming a documentary in haunted woods. Their found footage reveals escalating\nfear and confusion. Sounds, symbols, and disorientation take over. The terror builds without showing the\nthreat. A groundbreaking found-footage horror phenomenon."
+  }
+]

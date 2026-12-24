@@ -1,0 +1,602 @@
+[
+  {
+    "id": "urban-legend-1",
+    "title": "Naale Baa",
+    "region": "Karnataka",
+    "description": "A witch knocks on doors mimicking loved ones. If you respond, you die. To avoid her, people write \"Naale Baa\" (\"Come Tomorrow\") on their doors."
+  },
+  {
+    "id": "urban-legend-2",
+    "title": "Monkey Man of Delhi",
+    "region": "Delhi",
+    "description": "In 2001, panic gripped Delhi over a creature with claws and glowing eyes that attacked people at night. No one ever caught it."
+  },
+  {
+    "id": "urban-legend-3",
+    "title": "Chedipe",
+    "region": "Godavari Region, Telangana/Maharashtra",
+    "description": "A vampiric spirit, often described as a possessed woman who sucks blood from men at night, entering homes without a sound."
+  },
+  {
+    "id": "urban-legend-4",
+    "title": "Kuldhara Village Curse",
+    "region": "Rajasthan",
+    "description": "An entire village vanished overnight to escape a corrupt ruler, leaving behind a curse that no one can settle there again."
+  },
+  {
+    "id": "urban-legend-5",
+    "title": "Shaniwar Wada Screams",
+    "region": "Pune, Maharashtra",
+    "description": "The fort is said to echo the midnight screams of a murdered prince, especially on full moon nights."
+  },
+  {
+    "id": "urban-legend-6",
+    "title": "Dow Hill Ghosts",
+    "region": "Kurseong, West Bengal",
+    "description": "Students and teachers reported shadowy figures and phantom footsteps in this haunted school built in colonial times."
+  },
+  {
+    "id": "urban-legend-7",
+    "title": "Dumas Beach Whispers",
+    "region": "Gujarat",
+    "description": "Used for Hindu burials, this black sand beach is infamous for disembodied whispers and sudden disappearances at night."
+  },
+  {
+    "id": "urban-legend-8",
+    "title": "Aleya Ghost Lights",
+    "region": "West Bengal Sundarbans",
+    "description": "Fishermen speak of ghostly lights floating above the water that lead people to drown. They're believed to be spirits of the dead."
+  },
+  {
+    "id": "urban-legend-9",
+    "title": "Haunted Ramoji Film City",
+    "region": "Hyderabad",
+    "description": "Built on a battlefield, the film city is said to be plagued by spirits who cause unexplained accidents during shoots."
+  },
+  {
+    "id": "urban-legend-10",
+    "title": "GP Block Ghosts",
+    "region": "Meerut, Uttar Pradesh",
+    "description": "Locals claim to see four men drinking beer by candlelight in an abandoned house—no one knows who they are."
+  },
+  {
+    "id": "urban-legend-11",
+    "title": "Sanjay Van's Whispering Spirits",
+    "region": "Delhi",
+    "description": "This forest is home to eerie cries and figures vanishing into trees. Locals avoid it after sundown due to reports of being followed by unseen presences."
+  },
+  {
+    "id": "urban-legend-12",
+    "title": "The Screaming Bride of Mussoorie",
+    "region": "Uttarakhand",
+    "description": "People claim to hear a woman in bridal wear screaming and jumping off a cliff repeatedly—forever stuck in her tragic moment."
+  },
+  {
+    "id": "urban-legend-13",
+    "title": "Lambi Dehar Mines Curse",
+    "region": "Mussoorie, Uttarakhand",
+    "description": "Thousands of workers reportedly died here due to unsafe conditions. Since then, strange deaths, sounds, and sightings plague the mines."
+  },
+  {
+    "id": "urban-legend-14",
+    "title": "Bhuli Bhatiyari Ka Mahal",
+    "region": "Delhi",
+    "description": "An old hunting lodge said to be haunted by a queen who was abandoned. Visitors hear growls and feel pushed by invisible forces."
+  },
+  {
+    "id": "urban-legend-15",
+    "title": "Chudail of Jatinga",
+    "region": "Assam",
+    "description": "A mysterious village where birds commit suicide by flying into walls and fires—locals believe a chudail spirit controls them."
+  },
+  {
+    "id": "urban-legend-16",
+    "title": "Tower of Silence Myths",
+    "region": "Mumbai",
+    "description": "This Parsi site is said to be off-limits after dark. Locals report ghostly priests walking with burning lamps on the roof."
+  },
+  {
+    "id": "urban-legend-17",
+    "title": "The Crying Statue of Hyderabad",
+    "region": "Telangana",
+    "description": "A colonial-era statue is said to cry blood during full moons. Witnesses claim they’ve heard it whisper names of visitors."
+  },
+  {
+    "id": "urban-legend-18",
+    "title": "The Black-Eyed Boy of Himachal",
+    "region": "Himachal Pradesh",
+    "description": "A boy with pitch-black eyes is said to appear near remote mountain temples, staring silently until people run away."
+  },
+  {
+    "id": "urban-legend-19",
+    "title": "The Vanishing Hitchhiker of Kerala",
+    "region": "Kerala",
+    "description": "Drivers pick up a girl in white who asks for a ride to a cemetery—only to find the seat empty before arrival."
+  },
+  {
+    "id": "urban-legend-20",
+    "title": "The Floating Feet of Thane",
+    "region": "Maharashtra",
+    "description": "Joggers report seeing a woman in a sari gliding across the road with no feet touching the ground, vanishing on approach."
+  },
+  {
+    "id": "urban-legend-21",
+    "title": "Haunted Morgan House",
+    "region": "Kalimpong, West Bengal",
+    "description": "A colonial-era mansion said to be haunted by the ghost of Lady Morgan, whose footsteps echo through the halls at night."
+  },
+  {
+    "id": "urban-legend-22",
+    "title": "The Twins of Bengal",
+    "region": "West Bengal",
+    "description": "Several villages report mysterious twin births with identical birthmarks — some believe it’s the work of a ghost midwife seeking rebirth."
+  },
+  {
+    "id": "urban-legend-23",
+    "title": "Phantom of the Railway Colony",
+    "region": "Nagpur, Maharashtra",
+    "description": "Railway workers talk about a tall shadowy figure that walks the tracks silently and vanishes into moving trains."
+  },
+  {
+    "id": "urban-legend-24",
+    "title": "The Fire Walker of Ujjain",
+    "region": "Madhya Pradesh",
+    "description": "A man said to burst into flames every Mahashivratri and roam the ghats, screaming ancient hymns, before vanishing."
+  },
+  {
+    "id": "urban-legend-25",
+    "title": "The Silent Scream of Bhangarh",
+    "region": "Rajasthan",
+    "description": "At this infamous fort, people claim to hear a scream that doesn’t make a sound—just a painful pressure in the ears."
+  },
+  {
+    "id": "urban-legend-26",
+    "title": "The Djinn of Jamali Kamali",
+    "region": "Delhi",
+    "description": "This mosque-tomb duo is believed to house djinns who whisper names and appear as fleeting shadows in photographs."
+  },
+  {
+    "id": "urban-legend-27",
+    "title": "Parsi Firekeeper’s Curse",
+    "region": "Gujarat",
+    "description": "In ancient Parsi lore, a fire priest cursed thieves who stole sacred ashes — those caught develop strange burn marks and fevers."
+  },
+  {
+    "id": "urban-legend-28",
+    "title": "Haunted Tunnel No. 33",
+    "region": "Shimla, Himachal Pradesh",
+    "description": "Train passengers report seeing a British engineer’s ghost roaming the tunnel, looking confused, yet polite."
+  },
+  {
+    "id": "urban-legend-29",
+    "title": "The Red Saree Spirit of Agra",
+    "region": "Uttar Pradesh",
+    "description": "A woman in red is seen running along the Yamuna river, vanishing before reaching the Taj Mahal. Said to be a betrayed bride."
+  },
+  {
+    "id": "urban-legend-30",
+    "title": "The Cursed Circus of Coimbatore",
+    "region": "Tamil Nadu",
+    "description": "After a fire killed all performers in the 1960s, a deserted circus ground is said to echo laughter and drumrolls at 3:00 a.m."
+  },
+  {
+    "id": "urban-legend-31",
+    "title": "The Headless Ghost of Nadavayal",
+    "region": "Kerala",
+    "description": "Villagers say a headless apparition roams the plantation fields during harvest season, seeking its stolen skull."
+  },
+  {
+    "id": "urban-legend-32",
+    "title": "The Possessed Puppets of Varanasi",
+    "region": "Uttar Pradesh",
+    "description": "An old puppet shop is said to house dolls that change position and whisper chants at night when no one’s around."
+  },
+  {
+    "id": "urban-legend-33",
+    "title": "Bhawal Sanyasi Mystery",
+    "region": "Bengal",
+    "description": "A prince believed dead returned as a wandering monk years later. Courts debated his identity for decades, but the mystery persists."
+  },
+  {
+    "id": "urban-legend-34",
+    "title": "The Lady on the Tracks of Patna",
+    "region": "Bihar",
+    "description": "A spectral woman in white appears on train tracks near midnight, vanishing just before being struck—again and again."
+  },
+  {
+    "id": "urban-legend-35",
+    "title": "Haunted House of Civil Lines",
+    "region": "Kanpur, Uttar Pradesh",
+    "description": "This abandoned colonial house is said to trap the souls of former British officers, who appear in mirrors and doorways."
+  },
+  {
+    "id": "urban-legend-36",
+    "title": "Talking Tree of Meghalaya",
+    "region": "Meghalaya",
+    "description": "A sacred tree reportedly whispers to those who sit beneath it. But if you lie, the tree weeps blood-red sap and curses you."
+  },
+  {
+    "id": "urban-legend-37",
+    "title": "The Cave That Cries in Lonavala",
+    "region": "Maharashtra",
+    "description": "Hikers speak of a cave that drips continuously, even in droughts. Locals say it mourns a girl who died hiding there during war."
+  },
+  {
+    "id": "urban-legend-38",
+    "title": "The Night Marchers of Mangalore",
+    "region": "Karnataka",
+    "description": "People report ghostly processions moving silently through fields, wearing armor and carrying torches—but leaving no footprints."
+  },
+  {
+    "id": "urban-legend-39",
+    "title": "The Possessed Mirror of Jaipur",
+    "region": "Rajasthan",
+    "description": "A cursed mirror in an antique shop allegedly shows your death instead of your reflection if you gaze too long into it."
+  },
+  {
+    "id": "urban-legend-40",
+    "title": "Disappearing School Bus of Manipur",
+    "region": "Manipur",
+    "description": "Folklore tells of a school bus that drives children into a tunnel and never comes out. No one knows where the tunnel leads."
+  },
+  {
+    "id": "urban-legend-41",
+    "title": "The Witch of Wayanad",
+    "region": "Kerala",
+    "description": "A headless woman is said to appear in the plantations during rainstorms. Workers leave offerings to keep her calm."
+  },
+  {
+    "id": "urban-legend-42",
+    "title": "Haunted Hostel of Kota",
+    "region": "Rajasthan",
+    "description": "A coaching hostel is rumored to be haunted by students who took their own lives. Flickering lights and notes appear on walls mysteriously."
+  },
+  {
+    "id": "urban-legend-43",
+    "title": "The Mourning Widow of Varanasi",
+    "region": "Uttar Pradesh",
+    "description": "Locals say an old widow walks the ghats weeping, warning lovers of betrayal before disappearing into thin air."
+  },
+  {
+    "id": "urban-legend-44",
+    "title": "The Screaming Banyan of Ranchi",
+    "region": "Jharkhand",
+    "description": "This massive tree near the highway is known for screams that erupt without warning. Drivers avoid honking when passing by."
+  },
+  {
+    "id": "urban-legend-45",
+    "title": "Bhawal Palace Phantom",
+    "region": "Tripura",
+    "description": "A dead prince is believed to have returned from the grave here. Visitors report cold drafts and echoes of royal music at midnight."
+  },
+  {
+    "id": "urban-legend-46",
+    "title": "The Ghoul of Gateway",
+    "region": "Mumbai, Maharashtra",
+    "description": "A tall man with no face is seen walking backwards at the Gateway of India, dissolving into the Arabian Sea without a splash."
+  },
+  {
+    "id": "urban-legend-47",
+    "title": "Drowned Dancer of Juhu",
+    "region": "Mumbai, Maharashtra",
+    "description": "Beachgoers have seen a girl dancing on the waves at dusk. She always disappears as the tide rises, never leaving a trace."
+  },
+  {
+    "id": "urban-legend-48",
+    "title": "The Toy Train Terror",
+    "region": "Darjeeling, West Bengal",
+    "description": "Passengers claim a ghost child boards the last compartment and sings lullabies as the train snakes through foggy hills."
+  },
+  {
+    "id": "urban-legend-49",
+    "title": "Bhairav Baba’s Temple Curse",
+    "region": "Madhya Pradesh",
+    "description": "Those who disrespect the trident at this ancient temple suffer accidents or snake bites within a week, according to villagers."
+  },
+  {
+    "id": "urban-legend-50",
+    "title": "The Vanishing Tribe of Nicobar",
+    "region": "Andaman & Nicobar Islands",
+    "description": "A tribe once spotted by sailors is said to vanish upon approach. Some say they are spirits protecting the island’s secrets."
+  },
+  {
+    "id": "urban-legend-51",
+    "title": "The Drumbeats of Lonar Crater",
+    "region": "Maharashtra",
+    "description": "Locals claim to hear tribal drums at night near the lake formed by a meteor. Scientists find no explanation for the rhythmic sounds."
+  },
+  {
+    "id": "urban-legend-52",
+    "title": "The Temple That Bleeds – Kamakhya",
+    "region": "Assam",
+    "description": "Each June, the temple closes for three days claiming the goddess is menstruating. Priests say the river below turns red—some say it's just dye, others aren’t so sure."
+  },
+  {
+    "id": "urban-legend-53",
+    "title": "Nishi Dak Caller",
+    "region": "Bengal & Assam",
+    "description": "This spirit mimics the voice of your loved one at night to lure you out. If you answer, you vanish forever into the forests."
+  },
+  {
+    "id": "urban-legend-54",
+    "title": "The Bride of NH4",
+    "region": "Karnataka/Maharashtra Highway",
+    "description": "Truck drivers speak of a woman in bridal wear asking for a ride. If refused, she screams and appears in their rearview mirrors."
+  },
+  {
+    "id": "urban-legend-55",
+    "title": "Dancing Shadows of Tughlaqabad Fort",
+    "region": "Delhi",
+    "description": "Visitors see humanoid shadows dancing without any source of light, sometimes mimicking their own movements with a delay."
+  },
+  {
+    "id": "urban-legend-56",
+    "title": "The Sand Swallower of Rann",
+    "region": "Kutch, Gujarat",
+    "description": "A creature said to drag lone travelers beneath the desert surface. Windstorms reveal bones, but no explanation has ever surfaced."
+  },
+  {
+    "id": "urban-legend-57",
+    "title": "The Floating Lady of Juhu",
+    "region": "Mumbai",
+    "description": "A woman in white has been seen floating above the beach during early mornings—her footprints begin where the tide ends."
+  },
+  {
+    "id": "urban-legend-58",
+    "title": "Wailing Banyan of Orissa",
+    "region": "Odisha",
+    "description": "During moonlit nights, people hear a baby cry beneath an old banyan tree. Those who go looking never find anything—or return with madness."
+  },
+  {
+    "id": "urban-legend-59",
+    "title": "The Cursed Bridge of Arunachal",
+    "region": "Arunachal Pradesh",
+    "description": "Soldiers posted here avoid walking alone at night after tales of a weeping child who walks halfway across and disappears."
+  },
+  {
+    "id": "urban-legend-60",
+    "title": "The Hungry Ghost of Belapur Fort",
+    "region": "Navi Mumbai",
+    "description": "A ghostly figure is said to ask guards for food near midnight. Those who ignore it hear loud banging at their doors for nights afterward."
+  },
+  {
+    "id": "urban-legend-61",
+    "title": "The Djinn Tree of Lucknow",
+    "region": "Uttar Pradesh",
+    "description": "A banyan tree near an old dargah is believed to house djinns who grant wishes — but only if you return with a gift or risk their wrath."
+  },
+  {
+    "id": "urban-legend-62",
+    "title": "The Red-Eyed Beggar of Paharganj",
+    "region": "Delhi",
+    "description": "Tourists claim to have seen a red-eyed beggar who vanishes if you refuse him alms — and later appears in dreams warning of misfortune."
+  },
+  {
+    "id": "urban-legend-63",
+    "title": "The Possessed Doll of Kolkata",
+    "region": "West Bengal",
+    "description": "An old porcelain doll passed through generations is said to move its eyes and whisper secrets of the dead to children who hold it."
+  },
+  {
+    "id": "urban-legend-64",
+    "title": "The Man Who Walks on Fire",
+    "region": "Andhra Pradesh",
+    "description": "During local festivals, a silent man in saffron is said to walk barefoot across flaming coals, leaving behind no ashes — or footprints."
+  },
+  {
+    "id": "urban-legend-65",
+    "title": "The Mute Bride of Madh Island",
+    "region": "Mumbai, Maharashtra",
+    "description": "A silent woman in bridal wear is seen near a beach villa. She never speaks, but walks straight into the ocean and vanishes."
+  },
+  {
+    "id": "urban-legend-66",
+    "title": "Haunted Hostel of Manipal",
+    "region": "Karnataka",
+    "description": "Students claim a room locked since the 90s still echoes with crying sounds, and lights flicker if anyone tries to open it."
+  },
+  {
+    "id": "urban-legend-67",
+    "title": "The Green-Eyed Nun of Shimla",
+    "region": "Himachal Pradesh",
+    "description": "A nun with glowing green eyes is said to haunt an old missionary building, appearing in mirrors and crying blood."
+  },
+  {
+    "id": "urban-legend-68",
+    "title": "The Drumming Dead of Cherrapunji",
+    "region": "Meghalaya",
+    "description": "Locals believe spirits beat drums deep in the forests to lure travelers into sinkholes during rainstorms."
+  },
+  {
+    "id": "urban-legend-69",
+    "title": "The Whispers of Aravalli Hills",
+    "region": "Rajasthan",
+    "description": "Trekkers often report hearing voices that call their name — but no one is ever there. Following the voices leads to getting lost."
+  },
+  {
+    "id": "urban-legend-70",
+    "title": "The Vanishing Doctor of Cuttack",
+    "region": "Odisha",
+    "description": "A helpful doctor offers aid on highways at night. But those who visit his clinic find it abandoned since the 1980s."
+  },
+  {
+    "id": "urban-legend-71",
+    "title": "The Shadow of Sanchi Stupa",
+    "region": "Madhya Pradesh",
+    "description": "At dusk, a shadow figure is said to walk slowly around the stupa. Guards claim it follows them but leaves no footprints."
+  },
+  {
+    "id": "urban-legend-72",
+    "title": "The Black Dog of Bangalore",
+    "region": "Karnataka",
+    "description": "Motorists claim a massive black dog appears suddenly on highways, forcing accidents, only to disappear without a sound."
+  },
+  {
+    "id": "urban-legend-73",
+    "title": "The Mirror Woman of Madurai",
+    "region": "Tamil Nadu",
+    "description": "A spirit trapped in a mirror is said to haunt a 19th-century home. Visitors see her reflection even when standing alone."
+  },
+  {
+    "id": "urban-legend-74",
+    "title": "The Curse of Kanchipuram Silk",
+    "region": "Tamil Nadu",
+    "description": "A cursed loom once created a sari that caused deaths in the family of each bride who wore it. It was buried under a temple floor."
+  },
+  {
+    "id": "urban-legend-75",
+    "title": "The Owl Witch of Sikkim",
+    "region": "Sikkim",
+    "description": "A shape-shifting witch said to take the form of an owl and snatch the breath of sleeping villagers through their windows."
+  },
+  {
+    "id": "urban-legend-76",
+    "title": "The Milk Drinking Ganesha Statues",
+    "region": "Nationwide",
+    "description": "In 1995, Ganesha idols across India were said to drink milk offered by devotees. Scientists called it capillary action—believers called it divine."
+  },
+  {
+    "id": "urban-legend-77",
+    "title": "The Silent Procession of Latur",
+    "region": "Maharashtra",
+    "description": "Locals claim a phantom funeral procession appears in the fog, moving through streets without sound or footsteps."
+  },
+  {
+    "id": "urban-legend-78",
+    "title": "The Bleeding River of Bastar",
+    "region": "Chhattisgarh",
+    "description": "A river reportedly turns red during eclipses. Tribal elders say it's the blood of a betrayed goddess mourning alone in the jungle."
+  },
+  {
+    "id": "urban-legend-79",
+    "title": "The Stone Woman of Nashik",
+    "region": "Maharashtra",
+    "description": "An old statue of a woman is believed to turn her head at night toward anyone who speaks ill of her shrine."
+  },
+  {
+    "id": "urban-legend-80",
+    "title": "The Floating Lanterns of Umiam Lake",
+    "region": "Meghalaya",
+    "description": "Fishermen see glowing lanterns drift across the lake on moonless nights, believed to be souls of those lost in boating accidents."
+  },
+  {
+    "id": "urban-legend-81",
+    "title": "The Crying Banyan of Assam",
+    "region": "Assam",
+    "description": "Villagers claim a giant banyan tree cries drops of blood on full moon nights. The area is avoided during rituals."
+  },
+  {
+    "id": "urban-legend-82",
+    "title": "The Tattooed Ghost of Bhopal",
+    "region": "Madhya Pradesh",
+    "description": "A woman with glowing tattoos is seen standing near hospitals and vanishing when approached. She’s said to be a victim of medical malpractice."
+  },
+  {
+    "id": "urban-legend-83",
+    "title": "The Whispering Naga Serpent",
+    "region": "Nagaland",
+    "description": "A mythical naga spirit is said to whisper riddles into the ears of those who disrespect sacred stones — they lose their sanity in days."
+  },
+  {
+    "id": "urban-legend-84",
+    "title": "The Bell That Rings Itself",
+    "region": "Varanasi, Uttar Pradesh",
+    "description": "A temple bell reportedly rings on its own before a death in the area. Locals say it’s a warning from the underworld."
+  },
+  {
+    "id": "urban-legend-85",
+    "title": "The Dancing Monk of Nalanda",
+    "region": "Bihar",
+    "description": "Tourists have reported seeing a monk dancing in ancient ruins, only to discover he vanishes behind broken walls."
+  },
+  {
+    "id": "urban-legend-86",
+    "title": "The Dust Storm Witch",
+    "region": "Rajasthan",
+    "description": "When sudden dust storms rise, some say it’s the spirit of a desert witch searching for her lost child — travelers vanish if they follow her voice."
+  },
+  {
+    "id": "urban-legend-87",
+    "title": "The Headless Knight of Gwalior Fort",
+    "region": "Madhya Pradesh",
+    "description": "A ghostly knight with no head rides silently through the fort, still guarding the kingdom he swore to protect in life."
+  },
+  {
+    "id": "urban-legend-88",
+    "title": "The Screaming Wall of Jammu",
+    "region": "Jammu & Kashmir",
+    "description": "A house with a cracked wall lets out a high-pitched scream every night at 2:00 a.m. No one lives there now."
+  },
+  {
+    "id": "urban-legend-89",
+    "title": "The White Saree of Bhubaneswar",
+    "region": "Odisha",
+    "description": "A woman in white is often seen walking near the airport road — people who offer her a lift experience engine failures instantly."
+  },
+  {
+    "id": "urban-legend-90",
+    "title": "The Clapping Dead of Chhatarpur",
+    "region": "Madhya Pradesh",
+    "description": "Locals believe spirits of unburied dead clap in the fields to call farmers to their doom during late harvest season."
+  },
+  {
+    "id": "urban-legend-91",
+    "title": "The Laughing Patient of Pune",
+    "region": "Maharashtra",
+    "description": "A psychiatric ward is said to echo with laughter from a room that was locked after a patient mysteriously disappeared in the 80s."
+  },
+  {
+    "id": "urban-legend-92",
+    "title": "The Red Water Well of Bastar",
+    "region": "Chhattisgarh",
+    "description": "This tribal well reportedly fills with red water every summer, believed to be the blood of a spirit angry at deforestation."
+  },
+  {
+    "id": "urban-legend-93",
+    "title": "The Handprint That Returns",
+    "region": "Punjab",
+    "description": "No matter how many times it's cleaned or painted over, a bloody handprint appears on a wall of a school said to be cursed by a betrayed student."
+  },
+  {
+    "id": "urban-legend-94",
+    "title": "The Screaming Stepwell of Gujarat",
+    "region": "Gujarat",
+    "description": "People claim a stepwell screams during droughts, calling for sacrifice. One local tale tells of a girl who jumped in and vanished forever."
+  },
+  {
+    "id": "urban-legend-95",
+    "title": "The Fire-Eyed Saint of Kanyakumari",
+    "region": "Tamil Nadu",
+    "description": "A wandering saint is said to appear during solar eclipses with burning eyes, predicting the downfall of corrupt families."
+  },
+  {
+    "id": "urban-legend-96",
+    "title": "The Music That Kills",
+    "region": "Goa",
+    "description": "In a certain Portuguese-era house, a piano plays by itself. Anyone who tries to record it falls sick for weeks."
+  },
+  {
+    "id": "urban-legend-97",
+    "title": "The Bleeding Banyan of Mizoram",
+    "region": "Mizoram",
+    "description": "A tree chopped by builders is said to bleed. After ignoring tribal warnings, several workers were hospitalized with fevers and hallucinations."
+  },
+  {
+    "id": "urban-legend-98",
+    "title": "The Man in the Raincoat (Shillong)",
+    "region": "Meghalaya",
+    "description": "A man in a yellow raincoat asks for a ride and vanishes mid-journey. Every report describes him in exact detail — down to his missing boot."
+  },
+  {
+    "id": "urban-legend-99",
+    "title": "The Girl Who Knocks Thrice",
+    "region": "Haryana",
+    "description": "A young girl knocks three times on certain doors at midnight. If answered, misfortune follows. Her figure is seen in street cameras but never in person."
+  },
+  {
+    "id": "urban-legend-100",
+    "title": "The Vanishing Village of Arunachal",
+    "region": "Arunachal Pradesh",
+    "description": "A whole tribal village reportedly disappeared overnight in the 1960s. Only ashes and masks were found. Locals still don’t speak of it aloud."
+  }
+]
